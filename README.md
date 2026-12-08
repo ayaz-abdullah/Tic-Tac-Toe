@@ -1,4 +1,4 @@
-<img width="1279" height="719" alt="QR-Code-Generator" src="https://github.com/ayaz300/Tic-Tac-Toe/blob/main/Tic-Tac-Toe.png" />
+<img width="1279" height="719" alt="QR-Code-Generator" src="https://github.com/ayaz-abdullah/Tic-Tac-Toe/blob/main/Tic-Tac-Toe.png" />
 
 # 🎮 Tic Tac Toe Game
 
@@ -60,4 +60,4 @@ Contributions, feedback, and feature suggestions are highly appreciated! Feel fr
 ## 👨‍💻 Author
 
 **Ayaz**
-- GitHub: https://github.com/ayaz300/
+- GitHub: https://github.com/ayaz-abdullah/
